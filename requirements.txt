@@ -1,0 +1,12 @@
+# MiSyn Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Workflow management
+snakemake>=5.0.0
+
+# Bioinformatics libraries
+biopython>=1.76
+
+# Optional: for better Snakemake performance
+pulp>=2.0
+

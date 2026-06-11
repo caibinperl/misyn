@@ -1,0 +1,7 @@
+species:
+  - ath
+  - ptr
+flank_gene_num: 50
+blast:
+  e_value: 0.01
+  threads: 4

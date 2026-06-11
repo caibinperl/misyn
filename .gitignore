@@ -1,0 +1,7 @@
+__pycache__
+.snakemake
+.vscode
+data/*
+!data/gene
+!data/config.yml
+venv/
